@@ -1,6 +1,6 @@
 # Pipeworx for Cursor
 
-Give Cursor one MCP that reaches **6,453+ live-data tools across 1,682+ sources** — SEC filings, USPTO patents, FRED, Census, FDA, EPA, USAspending, Polymarket, Zillow, weather, and 1,674+ more — without loading 6,453+ tool schemas into your context window every turn.
+Give Cursor one MCP that reaches **live data from 5,300+ public sources** — SEC filings, USPTO patents, FRED, Census, FDA, EPA, USAspending, Polymarket, Zillow, weather, and thousands more — without loading every tool schema into your context window each turn.
 
 ## Install
 
@@ -33,7 +33,7 @@ Cursor picks the right tool via `ask_pipeworx` — no pack-name memorization req
 
 ## How it loads light
 
-The plugin exposes **~36 meta-tools**, not all 6,453+ — `ask_pipeworx({question})` and friends route at runtime. This matters double in Cursor because Cursor re-sends every tool definition on every turn; a 6,453+-tool dump would dominate the context budget.
+The plugin exposes a small set of meta-tools, not the whole catalog — `ask_pipeworx({question})` and friends route at runtime. This matters double in Cursor because Cursor re-sends every tool definition on every turn; a full catalog dump would dominate the context budget.
 
 ## Free tier + signup
 
@@ -43,13 +43,13 @@ No account at all still works: `https://gateway.pipeworx.io/pipeworx-catalog/mcp
 
 ## Verify after install
 
-Open the MCP settings panel — `pipeworx` should show a green dot with ~38 tools. Then try in chat:
+Open the MCP settings panel — `pipeworx` should show a green dot with its tools listed. Then try in chat:
 
 > What was the unemployment rate last month?
 
 ## What's loaded
 
-- **`ask_pipeworx`** — natural-language router across all 1,682+ sources.
+- **`ask_pipeworx`** — natural-language router across all 5,300+ sources.
 - **`discover_tools`** — top-20 relevant tools for a task, with full schemas.
 - **`entity_profile`** / **`compare_entities`** / **`recent_changes`** / **`resolve_entity`** — fan-out across multiple packs in one call.
 - **`validate_claim`** — fact-check claims against SEC XBRL.
